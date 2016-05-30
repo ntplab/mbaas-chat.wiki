@@ -1,5 +1,10 @@
 ## /v1/mb/user/{gid}/{uid}
 
+variable | 概要
+------ | ------
+gid| グループid
+uid | ユーザid
+
 ユーザ情報を削除する
 
 > DELETE

@@ -8,7 +8,7 @@ gid | グループid
 
 > GET
 
-    /v1/mb/user/{gid}/{uid}
+    /v1/mb/notify/{gid}
 
 > result(application/json)
 
